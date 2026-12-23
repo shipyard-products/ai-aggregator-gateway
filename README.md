@@ -76,3 +76,9 @@ curl -fsSL "https://raw.githubusercontent.com/ai-workspace-services/ai-aggregato
 
 客户端使用 New API 用户 Key；Provider Key 与 OAuth 不进入 Git 或客户端配置。
 本项目不替代 Cloudflare `edge-gateway` 的 Web SaaS `/api/*` 链路。
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
